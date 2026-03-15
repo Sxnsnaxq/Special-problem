@@ -1,0 +1,16 @@
+export enum DateTypeEnum {
+  DAY = 'DAY',
+  MONTH = 'MONTH',
+  YEAR = 'YEAR',
+}
+
+export enum DateFormateEnum {
+  DATE_LONG_YEAR_NO_TIME_NO_SPACE_EN = 'YYYYMMDD',
+  DATE_SHORT_YEAR_NO_TIME_TH = 'DD/MM/BB',
+  DATE_LONG_YEAR_NO_TIME_TH = 'DD/MM/BBBB',
+  DATE_SHORT_WITH_TIME_TH = 'D/M/BB HH:mm น.',
+  DATE_FULL_WITH_TIME_TH = 'DD/MM/BBBB HH:mm น.',
+  DATE_FULL_WITH_TIME = 'DD/MM/YYYY HH:mm:ss',
+  TIME_SHORT_TH = 'HH:mm น.',
+  MONTH_SHORT_YEAR_TH = 'MMMM BB',
+}
